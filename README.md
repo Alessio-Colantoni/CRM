@@ -4,14 +4,6 @@ CRM è una web application per la gestione di clienti, recapiti, offerte commerc
 
 Il sistema applica ruoli distinti per operatori, segreteria e amministratori e viene distribuito come un singolo servizio Java, senza un processo Node separato.
 
-## Web application
-
-L'istanza pubblica è disponibile su:
-
-**[https://crm-operativo.onrender.com](https://crm-operativo.onrender.com)**
-
-L'endpoint `GET /api/health` controlla anche la connessione al database.
-
 ## Funzionalità
 
 - Gestione dei clienti, dei dati anagrafici, dei telefoni e degli indirizzi email.
